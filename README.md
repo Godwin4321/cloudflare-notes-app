@@ -118,7 +118,7 @@ curl -X POST https://<your-worker>.workers.dev/notes   -H "Content-Type: applica
 
 ## 📹 Demo
 
-A Loom video demonstration explains:
+A Loom video demonstration explains: https://www.loom.com/share/4ca78f6a5c9a440bae9898bce0755643
 
 -   Architecture
 -   Terraform deployment
